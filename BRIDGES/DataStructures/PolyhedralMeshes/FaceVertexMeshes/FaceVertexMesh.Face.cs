@@ -16,6 +16,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.FaceVertexMeshes
             /// <summary>
             /// Ordered list of face <see cref="Vertex"/>.
             /// </summary>
+            /// <remarks> The order provides the face with an orientation. </remarks>
             protected List<Vertex> _faceVertices;
 
             /// <summary>
