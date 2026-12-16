@@ -18,7 +18,7 @@ namespace BRIDGES.Numerics.LinearAlgebra.Vectors
         /// <summary>
         /// Components of this <see cref="DenseVector{T}"/>.
         /// </summary>
-        private readonly T[] _components;
+        internal readonly T[] _components;
 
         #endregion
 
