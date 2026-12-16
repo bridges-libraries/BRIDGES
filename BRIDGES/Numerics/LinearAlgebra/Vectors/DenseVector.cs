@@ -18,7 +18,7 @@ namespace BRIDGES.Numerics.LinearAlgebra.Vectors
         /// <summary>
         /// Components of this <see cref="DenseVector{T}"/>.
         /// </summary>
-        private readonly T[] _components;
+        internal readonly T[] _components;
 
         #endregion
 
@@ -205,7 +205,7 @@ namespace BRIDGES.Numerics.LinearAlgebra.Vectors
         #region Public Methods
 
         /// <inheritdoc/>
-        public override T Get(int index)
+        public override T GetComponent(int index)
         {
             return _components[index];
         }
