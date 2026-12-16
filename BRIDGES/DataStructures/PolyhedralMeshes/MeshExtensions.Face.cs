@@ -13,9 +13,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes
         /// <summary>
         /// Computes the vector area of the face.
         /// </summary>
-        /// <typeparam name="VTraits"> Type defining the traits of the mesh vertices. </typeparam>
-        /// <typeparam name="ETraits"> Type defining the traits of the mesh edges. </typeparam>
-        /// <typeparam name="FTraits"> Type defining the traits of the mesh faces. </typeparam>
         /// <param name="face"> Face to operate on. </param>
         /// <returns> The vector whose direction is normal to the face, and whose length is the area of the face.</returns>
         public static Euc3D.Vector VectorArea<VTraits, ETraits, FTraits>(this Mesh<VTraits, ETraits, FTraits>.Face face)
@@ -37,9 +34,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes
         /// <summary>
         /// Computes the vector area of the face.
         /// </summary>
-        /// <typeparam name="VTraits"> Type defining the traits of the mesh vertices. </typeparam>
-        /// <typeparam name="ETraits"> Type defining the traits of the mesh edges. </typeparam>
-        /// <typeparam name="FTraits"> Type defining the traits of the mesh faces. </typeparam>
         /// <param name="face"></param>
         /// <returns> The <see langword="double"/>-precision value of the area. </returns>
         public static double Area<VTraits, ETraits, FTraits>(this Mesh<VTraits, ETraits, FTraits>.Face face)
@@ -55,9 +49,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes
         /// <summary>
         /// Computes the gradient of a scalar field 'u' over the triangular face.
         /// </summary>
-        /// <typeparam name="VTraits"> Type defining the traits of the mesh vertices. </typeparam>
-        /// <typeparam name="ETraits"> Type defining the traits of the mesh edges. </typeparam>
-        /// <typeparam name="FTraits"> Type defining the traits of the mesh faces. </typeparam>
         /// <param name="face"> Face on which the gradient is computed. </param>
         /// <param name="u"> Values of the scalar field for each face vertex. </param>
         /// <returns> The gradient vector of the scalar field. </returns>
@@ -88,9 +79,6 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes
         /// <summary>
         /// Computes the normalised gradient of a scalar field 'u' over the triangular face.
         /// </summary>
-        /// <typeparam name="VTraits"> Type defining the traits of the mesh vertices. </typeparam>
-        /// <typeparam name="ETraits"> Type defining the traits of the mesh edges. </typeparam>
-        /// <typeparam name="FTraits"> Type defining the traits of the mesh faces. </typeparam>
         /// <param name="face"> Face on which the gradient is computed. </param>
         /// <param name="u"> Values of the scalar field for each face vertex. </param>
         /// <returns> The gradient vector of the scalar field. </returns>

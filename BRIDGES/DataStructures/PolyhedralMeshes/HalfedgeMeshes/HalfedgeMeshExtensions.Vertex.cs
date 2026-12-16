@@ -7,6 +7,8 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMeshes
 {
     public static partial class HalfedgeMeshExtensions
     {
+        #region VTraits : IPositionTrait; FTraits : ITriangularTrait
+
         /// <summary>
         /// Computes the divergence of a normalised vector field 'X'.
         /// </summary>
@@ -53,5 +55,7 @@ namespace BRIDGES.DataStructures.PolyhedralMeshes.HalfedgeMeshes
 
             return divX;
         }
+
+        #endregion
     }
 }
